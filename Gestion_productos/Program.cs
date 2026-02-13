@@ -16,7 +16,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        producto p1 = new producto();
+        producto p1 = new producto(); // esto es una Instanciacion
         Console.WriteLine("==== Inventario ====");
         Console.WriteLine($"Nombre: Usb Killer");
         Console.WriteLine($"Precio: 2,000,000 Bolivares");
